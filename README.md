@@ -15,6 +15,10 @@
   </a>
 </p>
 
+<p align="center">
+  <a href="https://dovespire.com/products/liquid-templates">Website</a> · <a href="https://dovespire.com/docs/liquid-templates">Documentation</a>
+</p>
+
 The Strapi Liquid Templates Plugin is a custom plugin for Strapi which allows to design and manage your [liquidjs](https://liquidjs.com) email templates.
 
 > Need delivery logs, provider failover or emails sent on content changes? See [Liquid Email Templates Pro](#-liquid-email-templates-pro).
